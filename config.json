@@ -1,0 +1,32 @@
+{
+  "geo": "IT",
+  "days": 7,
+  "results_per_query": 15,
+  "top_per_topic": 5,
+  "small_channel_max_subs": 50000,
+  "trends_max": 20,
+  "watch_keywords": ["salento", "lecce", "puglia", "bari", "dj", "serato", "wordpress", "divi", "sito web", "mixer"],
+  "topics": [
+    {
+      "name": "Divi 5 e WordPress",
+      "queries": [
+        {"q": "Divi 5 tutorial", "lang": "en"},
+        {"q": "Divi 5 tutorial italiano", "region": "IT", "lang": "it"}
+      ]
+    },
+    {
+      "name": "Salento e Puglia (turismo)",
+      "queries": [
+        {"q": "Salento cosa vedere", "region": "IT", "lang": "it"},
+        {"q": "Puglia weekend spiagge", "region": "IT", "lang": "it"}
+      ]
+    },
+    {
+      "name": "DJ, mixer e Serato",
+      "queries": [
+        {"q": "Rane mixer Serato", "lang": "en"},
+        {"q": "Serato DJ tutorial italiano", "region": "IT", "lang": "it"}
+      ]
+    }
+  ]
+}
