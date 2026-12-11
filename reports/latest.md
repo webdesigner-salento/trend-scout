@@ -1,35 +1,31 @@
-# Trend scout — 2026-12-10
+# Trend scout — 2026-12-11
 
 Idee, non da copiare: usa questi video per capire cosa funziona (argomento, formato, titolo) e fai il tuo, con la tua voce.
 
 ## Ricerche in tendenza in Italia
 
-- jashari (500+)
-- classifica di jagiellonia białystok - crystal palace (200+)
-- vlahovic (200+)
-- jonbenet ramsey (200+)
-- mark zuckerberg (100+)
-- milionario (100+)
-- estrazione del lotto del 10 dicembre 2026 (2000+)
-- sunderland association football club (200+)
-- bayer leverkusen (200+)
-- hapoel be'er sheva f.c. vs juventus fc standings (2000+)
+- piovani (200+)
+- centomilacarie sanremo (200+)
+- belen (200+)
+- nicolò zaniolo (200+)
+- nausica e l'inganno (2000+)
+- il gattopardo (1000+)
+- luke littler (100+)
+- raiplay diretta (200+)
+- sanremo 77 (500+)
+- atreju (1000+)
 
 ## Divi 5 e WordPress
 
 **Crescono piu' in fretta**
 
-1. [Divi 5 variables just got way more powerful!](https://www.youtube.com/watch?v=kjwt8uBrFdQ) — Elegant Themes · 225.0K iscritti · 5.9K views · 6g fa · 35 views/ora · 9:40
-2. [Divi 5 Just Forced Me to Make a Big Decision 😩](https://www.youtube.com/watch?v=-D3gRBKQGas) — Divi University · 85.2K iscritti · 4.1K views · 6g fa · 28 views/ora · 12:33
-3. [Divi 5: Create an AMAZING Animated Footer Mega Menu – No Code!](https://www.youtube.com/watch?v=KXc98QLqZI0) — System 22 Web Design / Divi Theme Elementor WP · 28.9K iscritti · 283 views · 28h fa · 10 views/ora · 14:51
-4. [Divi 5 Live Q & A](https://www.youtube.com/watch?v=qwM9Ru8uT7g) — Divi University · 85.2K iscritti · 164 views · 21h fa · 7 views/ora · 1:01
-5. [Divi 5: Build an AMAZING Automatic Blog Page in Just 10 Minutes!](https://www.youtube.com/watch?v=0ES34-XT_8o) — System 22 Web Design / Divi Theme Elementor WP · 28.9K iscritti · 501 views · 6g fa · 3 views/ora · 10:38
+1. [Divi 5: Create an AMAZING Animated Footer Mega Menu – No Code!](https://www.youtube.com/watch?v=KXc98QLqZI0) — System 22 Web Design / Divi Theme Elementor WP · 28.9K iscritti · 366 views · 2g fa · 6 views/ora · 14:51
+2. [Divi 5 Live Q & A](https://www.youtube.com/watch?v=qwM9Ru8uT7g) — Divi University · 85.2K iscritti · 222 views · 46h fa · 4 views/ora · 1:01
+3. [divi animation teaser coming soon](https://www.youtube.com/watch?v=BgyyV90kZks) — Divi Next · 734 iscritti · 112 views · 38h fa · 2 views/ora · 0:25
+4. [How to Create Mega Menu Headers in Divi 5 with Divi Pixel](https://www.youtube.com/watch?v=ZQifuefhENs) — Divi Pixel · 691 iscritti · 102 views · 2g fa · 1 views/ora · 4:43
+5. [Divi 5 Framing & Seitenverhältnis: Bilder flexibel im Builder anpassen](https://www.youtube.com/watch?v=Zc637kNa6og) — Stefka Poessel · 110 iscritti · 26 views · 31h fa · 0 views/ora · 21:04
 
-**Piccoli canali che hanno fatto il botto** (piu' views che iscritti: il tema funziona anche senza un canale grande)
-
-1. [Build a WordPress Website with AI for FREE (Hindi Version)/ Google Antigravity + Divi 5](https://www.youtube.com/watch?v=QdbnAVYCQrw) — Manjay Ray · 7 iscritti · 102 views · 6g fa · 0 views/ora · 27:21
-
-Formato: 0 su 5 sono Shorts (60s o meno), 5 video lunghi.
+Formato: 1 su 5 sono Shorts (60s o meno), 4 video lunghi.
 
 ## Salento e Puglia (turismo)
 
@@ -39,6 +35,11 @@ Nessun risultato oggi.
 
 **Crescono piu' in fretta**
 
-1. [DJ Ricardo / Drum and Bass Scratch Routine with Serato DJ for iOS on RANE SYSTEM ONE](https://www.youtube.com/watch?v=RCNAmCXrqBo) — RANE DJ · 38.4K iscritti · 4.1K views · 44h fa · 92 views/ora · 0:28
+1. [DJ Ricardo / Drum and Bass Scratch Routine with Serato DJ for iOS on RANE SYSTEM ONE](https://www.youtube.com/watch?v=RCNAmCXrqBo) — RANE DJ · 38.4K iscritti · 7.1K views · 2g fa · 101 views/ora · 0:28
+2. [Rane 62 (Sixty-Two) with Stems in 2026! 🔥🎛️ #rane62 #djaypro #djstems](https://www.youtube.com/watch?v=yJtZyzTQDYE) — Badito Beatz · 80 iscritti · 183 views · 35h fa · 5 views/ora · 0:39
 
-Formato: 1 su 1 sono Shorts (60s o meno), 0 video lunghi.
+**Piccoli canali che hanno fatto il botto** (piu' views che iscritti: il tema funziona anche senza un canale grande)
+
+1. [Rane 62 (Sixty-Two) with Stems in 2026! 🔥🎛️ #rane62 #djaypro #djstems](https://www.youtube.com/watch?v=yJtZyzTQDYE) — Badito Beatz · 80 iscritti · 183 views · 35h fa · 5 views/ora · 0:39
+
+Formato: 2 su 2 sono Shorts (60s o meno), 0 video lunghi.
